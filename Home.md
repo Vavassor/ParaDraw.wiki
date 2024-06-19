@@ -25,7 +25,7 @@ Add this `DrawSphereSample` behaviour to an object and add the shape drawer to t
 
 By default, shapes are only drawn for a single frame. You can draw a shape for longer by passing a "duration" in seconds. This is useful for events like responding to user input. But watch out—if you use a longer duration and continuously draw in `Update`, it will stack many copies of the shape on top of each other!
 
-Below we draw the sphere for 3 seconds every time the "Use" button is pressed. (0.005f is the line width)
+The following draws the sphere for 3 seconds every time the "Use" button is pressed. (0.005f is the line width)
 
 ```
 using UdonSharp;
@@ -47,7 +47,7 @@ public class DrawSphereUseSample : UdonSharpBehaviour
 
 Lets say you're working on an interaction and it's misbehaving. So you want to draw the colliders in the user's line of sight to see what objects could possibly be interfering.
 
-Below, when the player presses "Use" we use a raycast to get all colliders so we can draw them.
+Below, when the player presses "Use" we use a [raycast](https://docs.unity3d.com/ScriptReference/Physics.RaycastNonAlloc.html) to get all colliders so we can draw them.
 
 ```
 using UdonSharp;
@@ -86,6 +86,8 @@ public class DrawColliders : UdonSharpBehaviour
     }
 }
 ```
+
+![Screenshot 2024-06-19 152633](https://github.com/Vavassor/ParaDraw/assets/8423688/98db1e66-8c57-4c1c-9229-73984fe46a32)
 
 ## Disabling Drawing
 
