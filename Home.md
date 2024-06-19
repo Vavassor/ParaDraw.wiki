@@ -86,3 +86,25 @@ public class DrawColliders : UdonSharpBehaviour
     }
 }
 ```
+
+## Disabling Drawing
+
+You can hide drawings at any time by simply disabling the `ShapeDrawer`! You can also create multiple layers of visualizations by using multiple `ShapeDrawer` objects, which can be enabled or disabled separately. The following example toggles the shape drawer when you press the "H" key. (alternate controls would be more convenient in VR)
+
+```
+using UdonSharp;
+using UnityEngine;
+
+public class DisableDrawer : UdonSharpBehaviour
+{
+    public OrchidSeal.ParaDraw.ShapeDrawer shapeDrawer;
+
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.H))
+        {
+            shapeDrawer.gameObject.SetActive(!shapeDrawer.gameObject.activeSelf);
+        }
+    }
+}
+```
