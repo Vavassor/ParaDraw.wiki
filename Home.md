@@ -1,5 +1,10 @@
 ParaDraw is a drawing tool for visual debugging. First, [add the package](https://github.com/Vavassor/ParaDraw?tab=readme-ov-file#getting-started). Then, drag the ShapeDrawer prefab into your scene. ShapeDrawer is in the folder `Packages/ParaDraw/Runtime/Prefabs`.
 
+> :warning: On PC, to make lines show through nearby surfaces add the "Depth Light ParaDraw" prefab. This enables the [camera depth texture](https://docs.unity3d.com/Manual/SL-CameraDepthTexture.html). You don't need it if you already use any of the following.
+> - A realtime directional light with shadows enabled.
+> - The DepthGet prefab from [Poiyomi](https://poiyomi.com).
+> - The Depth Light prefab in [Mochie's Unity shaders](https://github.com/MochiesCode/Mochies-Unity-Shaders).
+
 ## ShapeDrawer
 
 `ShapeDrawer` is an [immediate-mode API](https://en.wikipedia.org/wiki/Immediate_mode_(computer_graphics)), meaning that you draw things on demand instead of creating objects up front. You can draw a sphere using the following [Udon Sharp](https://udonsharp.docs.vrchat.com/) script.
